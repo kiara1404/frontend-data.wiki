@@ -14,6 +14,19 @@ XML staat voor Extensible Markup Language. Het wordt gebruikt voor overzetten, o
 Je ziet hierboven verschillende `attributes`:
 * cx en cy staan voor de x en y as voor het midden van de cirkel. Wanneer je dit niet meegeeft, staat deze standaard op (0,0)
 * r staat voor radius
+```html
+    <svg width="200" height="200">
+        <rect width="200" height="70"></rect>
+    </svg>
+```
+Uit de twee voorbeelden zie je dat ik `circle` en `rect` gebruikt heb. Dit zijn al bestaande vormen die je kan gebruiken bij het maken van een SVG. Hieronder een lijstje van welke shapes er allemaal al zijn:
+* Rectangle 
+* Circle 
+* Ellipse 
+* Line 
+* Polyline 
+* Polygon 
+* Path 
 
 
 ### Bronnen
