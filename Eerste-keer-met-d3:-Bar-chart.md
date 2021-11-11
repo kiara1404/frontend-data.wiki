@@ -119,3 +119,4 @@ csv('data.csv').then(data => {
     render(data);
 });
 ```
+![bar chart](https://github.com/kiara1404/frontend-data/blob/main/Screenshot%202021-11-11%20at%2012.28.04.png)
