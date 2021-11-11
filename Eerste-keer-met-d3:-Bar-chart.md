@@ -29,3 +29,12 @@ Hierna kreeg ik nog steeds geen data in mijn browser. Toen kwam ik een comment o
 ```
 npm i http-server
 ```
+
+Ik heb daarna ervoor gezord dat de server aanroepen en rollup samen in één command aan te roepen waren met `npm run build`
+
+```json
+"scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rollup -c && http-server"
+  },
+```
