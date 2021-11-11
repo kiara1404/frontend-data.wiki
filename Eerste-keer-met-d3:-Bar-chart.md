@@ -21,7 +21,10 @@ export default {
     plugins: [buble()]
 };
 ```
-
+Ik wist eigenlijk niet zo goed wat rollup precies deed, het enige wat ik weet is dat er een bundle.js wordt aangemaakt die je aanroept in je htlml volgens een `script` tag. Elke keer dat ik een aanpassing deed in mijn code moest ik onderstaande command invoeren zodat de `bundle.js` aangepast werd naar de meest recente versie in mijn code.
+```
+npm run build
+```
 Hierna kreeg ik nog steeds geen data in mijn browser. Toen kwam ik een comment op zijn video tegen, die tegen hetzelfde probleem aanliep. Curran had hierop gereageerd dat dit klopte, omdat de data alleen getoond kon worden wanneer er met een live server gewerkt werd. Hierdoor heb ik 
 ```
 npm i http-server
