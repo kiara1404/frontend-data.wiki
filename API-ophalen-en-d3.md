@@ -1,3 +1,8 @@
+```html
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="index.js"></script>
+```
+
 ```js
 const endpoint = 'https://dataderden.cbs.nl/ODataApi/OData/50080NED' // api url
 
