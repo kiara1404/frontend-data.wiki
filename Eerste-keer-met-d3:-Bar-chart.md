@@ -119,7 +119,7 @@ csv('data.csv').then(data => {
     render(data);
 });
 ```
-![bar chart](https://github.com/kiara1404/frontend-data/blob/main/Screenshot%202021-11-11%20at%2012.28.04.png)
+![bar chart](https://github.com/kiara1404/frontend-data/blob/main/wiki/Screenshot%202021-11-11%20at%2012.28.04.png)
 
 #### Bronnen
 Curran Kelleher. (2018, 30 augustus). Making a Bar Chart with D3.js and SVG [Reloaded] [Video]. YouTube. https://www.youtube.com/watch?v=NlBt-7PuaLk&t=320sD. (z.d.).      
