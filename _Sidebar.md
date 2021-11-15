@@ -1,9 +1,10 @@
 ## Inhoudsopgave
 
 
-### Technisch onderzoek     
-[d3 Scales]() 
-[d3 Axis]()         
+### Technisch onderzoek   
+[SVG]()  
+[d3]() 
+        
    
 ### Oefenen mt d3
 [Eerste bar chart]()   
