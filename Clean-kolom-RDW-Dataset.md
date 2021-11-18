@@ -61,7 +61,7 @@ getData(endpoint)
     })
 ```
 
-``js
+```js
 const countedData = cleanRemainingData.reduce(function (acc, curr) {
             return acc[curr] ? ++acc[curr] : acc[curr] = 1, acc
         }, {});
