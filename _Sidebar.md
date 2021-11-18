@@ -14,6 +14,6 @@
 ### Externe Dataset     
 [RDW Dataset]()     
 [Verbinden met API](https://github.com/kiara1404/frontend-data/wiki/Verbinden-met-API)     
-[Kolom opschonen]()     
+[Kolom opschonen](https://github.com/kiara1404/frontend-data/wiki/Clean-kolom-RDW-Dataset)     
 [Schets]()     
 [Chart met d3]()     
