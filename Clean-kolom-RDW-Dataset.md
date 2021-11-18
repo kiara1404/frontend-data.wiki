@@ -60,4 +60,12 @@ getData(endpoint)
  
     })
 ```
+
+``js
+const countedData = cleanRemainingData.reduce(function (acc, curr) {
+            return acc[curr] ? ++acc[curr] : acc[curr] = 1, acc
+        }, {});
+        console.log(countedData)
+    })
+```
 ![](https://github.com/kiara1404/frontend-data/blob/main/wiki/screenshot-aantallen.png)
