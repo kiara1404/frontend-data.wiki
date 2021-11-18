@@ -60,3 +60,4 @@ getData(endpoint)
  
     })
 ```
+![](https://github.com/kiara1404/frontend-data/blob/main/wiki/screenshot-aantallen.png)
