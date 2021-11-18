@@ -62,6 +62,7 @@ getData(endpoint)
 ```
 
 ```js
+// bron: https://stackoverflow.com/questions/5667888/counting-the-occurrences-frequency-of-array-elements
 const countedData = cleanRemainingData.reduce(function (acc, curr) {
             return acc[curr] ? ++acc[curr] : acc[curr] = 1, acc
         }, {});
