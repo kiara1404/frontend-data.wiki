@@ -2,19 +2,18 @@
 
 
 ### Technisch onderzoek   
-[SVG]()  
+[SVG](https://github.com/kiara1404/frontend-data/wiki/Introductie-SVG)  
 [d3]() 
         
    
-### Oefenen mt d3
-[Eerste bar chart]()   
-[]()     
-[]()     
+### Oefenen met d3
+[Eerste bar chart](https://github.com/kiara1404/frontend-data/wiki/Eerste-keer-met-d3:-Bar-chart)   
+[Scales]()     
+[Transitions]()     
   
-### RIVM Data     
-[Onderwerp](https://github.com/kiara1404/functional-programming/wiki/Onderwerp)     
-[Verbinden met API](https://github.com/kiara1404/functional-programming/wiki/Verbinden-met-RIVM-API)     
-[Dataset verkennen](https://github.com/kiara1404/functional-programming/wiki/Dataset-verkennen)
-[Data als CSV inladen]()     
-[]()     
-[]()     
+### Externe Dataset     
+[RDW Dataset]()     
+[Verbinden met API]()     
+[Kolom opschonen]()     
+[Schets]()     
+[Chart met d3]()     
