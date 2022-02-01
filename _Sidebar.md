@@ -3,7 +3,7 @@
 
 ### Technisch onderzoek   
 [SVG](https://github.com/kiara1404/frontend-data/wiki/Introductie-SVG)  
-[d3](https://github.com/kiara1404/frontend-data/wiki/d3) 
+[d3](https://github.com/kiara1404/frontend-data/wiki/d3)     
 [enter(), update(), exit()](https://github.com/kiara1404/frontend-data/wiki/d3) 
         
    
