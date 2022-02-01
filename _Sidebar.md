@@ -10,7 +10,7 @@
 [Eerste bar chart](https://github.com/kiara1404/frontend-data/wiki/Eerste-keer-met-d3:-Bar-chart)   
 [eerste opzet](https://github.com/kiara1404/frontend-data/wiki/Eerste-opzet-met-eigen-data)    
 [d3 opdelen in functies](https://github.com/kiara1404/frontend-data/wiki/Opdelen-in-functies)     
-[data toggle]()
+[data toggle](https://github.com/kiara1404/frontend-data/wiki/Data-toggle)
    
   
 ### Externe Dataset         
