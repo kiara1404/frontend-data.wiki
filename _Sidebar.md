@@ -4,17 +4,18 @@
 ### Technisch onderzoek   
 [SVG](https://github.com/kiara1404/frontend-data/wiki/Introductie-SVG)  
 [d3](https://github.com/kiara1404/frontend-data/wiki/d3)     
-[enter(), update(), exit()](https://github.com/kiara1404/frontend-data/wiki/d3) 
         
    
 ### Leer proces
 [Eerste bar chart](https://github.com/kiara1404/frontend-data/wiki/Eerste-keer-met-d3:-Bar-chart)   
-[Chart met d3]()
+[eerste opzet]()
+[d3 opdelen in functies]()
+[data toggle]()
    
   
 ### Externe Dataset         
 [Verbinden met API](https://github.com/kiara1404/frontend-data/wiki/Verbinden-met-API)     
-[Kolom opschonen](https://github.com/kiara1404/frontend-data/wiki/Clean-kolom-RDW-Dataset)  
+[Data opschonen](https://github.com/kiara1404/frontend-data/wiki/Data-opschonen)  
 [Chainen](https://github.com/kiara1404/frontend-data/wiki/Chainen)   
      
      
