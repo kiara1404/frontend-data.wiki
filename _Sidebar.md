@@ -9,7 +9,7 @@
 ### Leer proces
 [Eerste bar chart](https://github.com/kiara1404/frontend-data/wiki/Eerste-keer-met-d3:-Bar-chart)   
 [eerste opzet]()    
-[d3 opdelen in functies]()     
+[d3 opdelen in functies](https://github.com/kiara1404/frontend-data/wiki/Opdelen-in-functies)     
 [data toggle]()
    
   
